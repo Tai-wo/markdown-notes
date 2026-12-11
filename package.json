@@ -1,0 +1,11 @@
+{
+  "name": "markdown-notes",
+  "version": "1.0.0",
+  "description": "Markdown notes app with a hand-written, XSS-safe parser and tests",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

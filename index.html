@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdown Notes</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <div class="bar">
+    <button id="new">+ New note</button>
+  </div>
+  <input id="search" type="search" placeholder="Search notes..." aria-label="Search notes">
+  <ul id="list"></ul>
+</aside>
+<section class="editor">
+  <div class="bar">
+    <span id="stats"></span>
+    <span><button id="export">Export .md</button> <button id="delete">Delete</button></span>
+  </div>
+  <div class="panes">
+    <textarea id="text" placeholder="Write Markdown here..." aria-label="Note editor"></textarea>
+    <article id="preview"></article>
+  </div>
+</section>
+<script type="module" src="app.js"></script>
+</body>
+</html>
